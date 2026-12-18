@@ -13,43 +13,11 @@
 ### Tech Base Camp — Internal Solution Lead / Senior Full-Stack Developer
 *2021 – Present*
 
-**Projects**
-
-- **A Ramen**: Mobile App & Dashboard, CMS, LINE LIFF Member App, Campaigns, BOM, e-Tax, Datamart, AI Chatbot, Website
-- **Food Cost Management (FCM)**
-- **Food Intelligence Platform**
-- **POS Application & Back Office** · **Platform Operator**
-- **BMEX**
-- **KBank**: K-Asset, Asset Fund, KA CalTax, KVPE, DOSR, Net Zero CEO, Personal Insure Life, Product Recommender, Score Recommender, WP Lifetime, K-Climate, K-Foundation, KVision 2026
-- **BAAC**
-- **SCB Alpha X**
-- **ETDA**
-- **Bangkok CitiSmart** · **BKK Menu**
-- **Singha Estate**
-- **AP Thai**: ESG, FixCare
-- **Nissan** · **Nissan Leasing** · **NLTH**
-- **EVme**: AION, Dealer
-- **Q-Fresh**
-- **AI Sarabun** · **AUCT OCR** · **Thai Spell Checker** · **Figma AI Spell Checker**
-- **KGP** · **SEMR** · **Carbon2** · **Homerun**
-- **Cortex** · **Cortex Shift**
-- **Rakpahnan** · **SeaYouTomorrow**
-- **TokenRadar** · **NFT Wardener** 
-- **Tech Base Camp Website** · **TBC Internal Service**
 
 ### Mor Corporation — Backend Developer
 *June 2019 – 2021*
 
-Maintained and improved the **HIS (Hospital Information System)** for **Ramathibodi Chakri Naruebodindra Hospital**.
-
-**Highlights**
-- Medical record document
-- Doctor fee recording system
-- SAP accounting integration and civil registration database integration
-- Integrations with in-hospital systems (X-Ray, Laboratory)
-- Data management, UI and cross-department data linking
-
-**Tools**: Python (Django + REST framework) · QML · ReactJS · Docker · Postman · Figma · JasperSoft · GitLab · Ubuntu
+Maintained and improved the **HIS (Hospital Information System)** for **Hospital**.
 
 ---
 
